@@ -1,0 +1,22 @@
+{
+  "name": "freelance-apply",
+  "version": "1.0.0",
+  "description": "Auto-apply to freelance jobs using LinkedIn profile data and AI-generated cover letters",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "apply": "node index.js apply",
+    "auth:linkedin": "node index.js auth-linkedin",
+    "install-browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@playwright/test": "^1.49.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "open": "^10.1.0",
+    "playwright": "^1.49.0"
+  }
+}
